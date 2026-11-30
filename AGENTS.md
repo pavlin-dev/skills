@@ -2,6 +2,10 @@
 
 This repository is a Claude Code plugin (`pavlin-skills`) and its marketplace (`pavlin-dev`). Each skill lives in `skills/<name>/SKILL.md`, its helper scripts in `skills/<name>/scripts/`. People install it on their own machines, so every skill must work anywhere.
 
+## Skills state principles, not recipes
+
+Follow the `skill-writing` skill (`skills/skill-writing/SKILL.md`) when writing or editing any skill here. In short: write the principle and its reason, so it can be applied to cases nobody listed. Concrete things are marked examples, or facts the agent could not work out itself (exact commands of a shipped script, measured values, hard limits, safety rules).
+
 ## Skills must be portable
 
 A skill describes *how to do the job*, not the machine it was first written on. When writing or editing a skill or its scripts:
