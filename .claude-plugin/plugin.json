@@ -1,7 +1,7 @@
 {
   "name": "pavlin-skills",
-  "version": "0.20.1",
-  "description": "Pavlin's Claude Code skills (finding and validating business opportunities, marketing strategy and content, engaging short promo videos, motion-design and cartoon explainer videos, …).",
+  "version": "0.21.0",
+  "description": "Pavlin's Claude Code skills (finding and validating business opportunities, marketing strategy and content, engaging short promo videos, motion-design and cartoon explainer videos, building apps that respect attention, …).",
   "author": {
     "name": "pavlin-dev",
     "url": "https://github.com/pavlin-dev"
