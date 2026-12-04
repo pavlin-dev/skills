@@ -1,65 +1,83 @@
 ---
 name: vibecoded-ui-tells
-description: A list of the signs that a web or app interface was generated on autopilot ("vibecoded") - the look people now recognise within a second as AI-made - and how to use it - as a mirror to hold up to your own UI before showing it, not as a recipe. Use whenever you design, build, restyle or review any visible UI (landing page, dashboard, app screen, banner, slide, promo frame), and when the user says a screen looks generic, AI-made, templated, "vibecoded" or soulless.
+description: How to notice that an interface you are making looks generated on autopilot ("vibecoded", AI-made, templated) and why that happens - a test for whether a visual choice was decided or just arrived, plus a list of the signs people now recognise within a second (default gradients and glows, hype copy, identical icon cards, the standard landing page order, invented numbers, decoration that fits any product). It is a mirror, not a recipe - it says what to notice, not what to put instead. Use whenever you design, build, restyle or review a visible interface (landing page, website, dashboard, app screen), and when the user says a screen looks generic, AI-made, vibecoded, templated or soulless.
 ---
 
 # Vibecoded UI tells
 
-An agent left alone produces the most probable interface: the average of every landing page it has seen. Probable looks finished, so it is tempting, and it is exactly what makes a product look like it has no author. People spot it instantly and then trust the product less, whatever it does well.
+Left alone, an agent builds the most probable interface: the average of every page it has seen. The average looks finished, which is why it is tempting, and it is the same average everyone else's agent produced. People recognise it within a second, conclude that nobody thought about this product, and trust it less.
 
-This skill gives you the tells so you notice them in your own work. It does not say what to put instead. That depends on the product, and a fixed replacement just becomes the next tell.
+**The test that matters most: could this screen belong to a different product if you swapped the logo and the words? If yes, it is generic, however clean it is.** The list of tells further down is only the current form of that problem. The fashions in it will change. The test will not.
 
-## How to use it
+This skill tells you what to notice. It deliberately does not tell you what to put instead, because any fixed replacement becomes the next thing every generated page shares.
 
-1. **Build or open the screen, look at it (render it, take a screenshot), then go through the tells.** Reading code hides most of them, because they are visual.
-2. **Name which tells are present, and for each ask: did I choose this for this product, or did it just arrive?** A purple gradient the brand actually owns is a decision. The same gradient because it came first is a tell. The test is the decision, not the element.
-3. **Fix by deciding, not by swapping.** If a tell is there by default, ask what this product, these people and this content would call for, and answer from that. If your fix is "the thing other sites do instead", you have only moved to the next template.
+## Decided or arrived
+
+A tell is not a forbidden element. It is an element that is there because it came first. The same gradient can be a brand's own colour or the default.
+
+Asking yourself "did I choose this?" is not enough, because a reason can be invented for anything afterwards. So the reason has to pass a harder check: **it names something true of this product that would not be true of another one.** These are examples of the difference:
+
+| A reason that fits any product (so not a reason) | A reason that belongs to this product |
+|---|---|
+| "the gradient feels modern and innovative" | "these two colours are the brand's, and the gradient is on its packaging" |
+| "three cards with icons explain the features clearly" | "the product does one thing, so the page shows that one thing happening" |
+| "dark mode looks professional" | "people use this at night, next to a sleeping child" |
+
+Where no such reason exists yet, the honest move is to go and find the material, not to pick the second most probable option. Material is whatever only this product has: its real content and data, its real screens, the words its users say, the place and situation it is used in, what it does differently. If you know too little about the product to answer, that is the finding. Ask the user, or say that the design is generic because the input was.
+
+## When and how to look
+
+- **While deciding, not only at the end.** A default is cheapest to catch at the moment you reach for it.
+- **Before showing the result, look at it rendered.** If you can open the page or take a screenshot, do, because most tells are invisible in code. Then go through the list and name the ones present.
+- **Tell the user what you found and what you left.** A tell you kept on purpose is worth one line, so they can disagree.
 
 ## The tells
 
-Marked as common signs, not laws. One of them alone means little; a screen with six is unmistakable.
+A list of common signs at the time of writing, not laws and not complete. One alone means little. Several together are unmistakable. What they share is the reason they are tells: each is the first thing that arrives, and each would fit any product.
+
+**The structure (the strongest tells, and the ones a restyle does not touch)**
+- The standard landing page order: hero, three feature cards, social proof, pricing, final call to action, whatever the product is.
+- Rows of identical cards: an icon in a tinted rounded square, a bold title, two lines of grey text. The icons decorate and carry no meaning.
+- Everything centred and equally weighted, so nothing is clearly the most important thing on the screen.
+- A dashboard as a wall of equal number tiles, each with a green arrow and a small sparkline.
 
 **Colour and surface**
-- Purple-to-blue or pink-to-orange gradients on backgrounds, buttons or headline text. Gradient text especially.
-- Glows, blurred colour blobs and orbs behind content, drop shadows with colour.
-- Glass cards (translucent, blurred, hairline border) stacked on a dark gradient.
-- Many hues competing, none clearly the accent; or every accent used at once.
-- Dark mode by default with neon on top, chosen because it feels "techy".
+- Purple to blue or pink to orange gradients on backgrounds, buttons or headline text.
+- Glows, blurred colour blobs behind content, coloured shadows.
+- Translucent "glass" cards with a hairline border on a dark gradient.
+- Dark with neon accents, chosen because it feels technical.
+- The same large radius on everything, a card and the button inside it alike.
 
-**Type and copy**
-- Headlines that greet or hype: "Welcome back!", "Supercharge your workflow", "Unleash", "Seamless", "Revolutionize", "Elevate".
-- Exclamation marks, rhetorical questions, and emoji used as labels or bullets.
-- Uppercase, letter-spaced micro-labels over every section ("FEATURES", "HOW IT WORKS").
-- Tiny "New", "AI-powered" or "Beta" pill badges placed on things that are not new.
-- Claims with no source: round numbers, "trusted by thousands", fake testimonials, invented logos or stats.
-- The same sentence rhythm everywhere: three short parallel phrases, a headline with a colon.
-- Italic or gradient emphasis on one word of the headline.
-
-**Layout and components**
-- The same section order every time: hero, three feature cards with icons, social proof, pricing, final call to action.
-- Rows of identical cards with an icon in a tinted rounded square, a bold title and two lines of grey text.
-- Everything centred; everything the same width; no part of the screen is clearly more important than the rest.
-- Large radii on everything, including things that should not be soft; the same radius on a card and on the button inside it.
-- Icons from one default set used decoratively, with no meaning attached.
-- Spacing that is almost even but not quite: gaps that differ by a few pixels without a reason, no visible grid.
-- Dashboards that are a wall of equal KPI tiles with a green up-arrow and a small sparkline each.
+**Words**
+- Headlines that hype or greet: "Supercharge your workflow", "Unleash", "Seamless", "Elevate", "Welcome back!".
+- Emoji as labels or bullets, exclamation marks, one headline word in italic or gradient.
+- Small uppercase spaced-out labels over every section, and "New" or "AI-powered" pills on things that are neither.
+- The same rhythm everywhere: three short parallel phrases, a headline with a colon.
 
 **Motion and decoration**
-- Things that pulse, float, shimmer or bounce without anything having happened.
-- Everything fades up on scroll, with the same delay.
-- Filler illustrations: abstract blobs, 3D shapes, mesh gradients, stock-looking people, decoration that would fit any product.
+- Things that pulse, float, shimmer or bounce when nothing happened. Everything fading up on scroll.
+- Filler pictures: abstract shapes, mesh gradients, stock-like people, anything that would decorate any product equally well.
 
-**Content**
-- Placeholder-quality data: "John Doe", "Acme", lorem ipsum, perfectly round numbers, charts with a smooth invented curve.
-- Nothing in the screen could only belong to this product. Swap the logo and the text, and it would still work for a different company.
+**Carelessness (signs that nobody looked)**
+- Gaps that differ by a few pixels without a reason, elements that almost line up.
+- Placeholder content left in: "John Doe", "Acme", lorem ipsum, a chart with a smooth invented curve.
+
+A new tell that is not on this list has the same two marks: you have seen it on many unrelated products lately, and it arrived without you thinking about it.
+
+## One thing here is a rule, not a tell
+
+**Do not invent claims: testimonials, customer logos, user counts, ratings, statistics.** Generated pages are full of them, and unlike a gradient they are not a matter of taste. They are false statements about a real product, and they can cost the user their credibility or worse. If the proof does not exist, the section does not exist, or it holds a clearly marked placeholder that the user is told about.
 
 ## The mistakes on either side
 
-- **Leaving the default.** Most failures. The tells are the path of least resistance, so assume you drifted onto them until you have looked.
-- **Overcorrecting into a new template.** Removing every tell and ending with grey boxes and thin type is also a look people recognise, and it is lifeless. "Not AI-looking" is not the goal. A screen that clearly belongs to this product is.
-- **Treating the list as banned words.** An element is a tell when it is there by habit. The same element with a reason is design.
-- **Fixing only the surface.** Restyling the colours of the same layout and copy leaves the biggest tells (structure and sameness) untouched.
+- **Leaving the default.** The most common one. Assume you drifted onto the tells until you have looked.
+- **Swapping to the next template.** Removing the gradient and reaching for whatever style is replacing it (grain, brutalism, a bento grid) is the same mistake one fashion later.
+- **Stripping until nothing is left.** Grey boxes and thin type are also a recognisable look, and a lifeless one. "Does not look AI-made" is not the goal. "Could only be this product" is.
+- **Fighting convention.** Navigation where people expect it, a form that looks like a form, a pricing table for prices: these are familiar because people rely on them to find their way. Being predictable in how a thing works is a kindness. The tells are about expression and content, not about conventions people navigate by.
+- **Redesigning what nobody asked you to.** In an existing product, the design system and the brand are decisions already made, and they win over this list. If you are asked for a small change and you see tells around it, name them and offer, do not restyle the page uninvited.
 
 ## How solid this is
 
-This is an observed pattern, not research: it reflects what AI-generated interfaces looked like when this was written. The specific fashions will change, and today's fix becomes tomorrow's tell, which is why the skill holds the question (did I decide this?) and not an answer. Update the list when new tells appear.
+The test (would it fit another product?) and the rule about invented claims are firm. The list is an observation of what generated interfaces looked like when this was written, not research, and it will age: update it when the signs change. That people trust generic-looking products less is common experience, not a measured result.
+
+If this repository's `app-building` skill is in use, it covers what a screen shows and how much. This skill covers only whether the way it looks and speaks was decided.
