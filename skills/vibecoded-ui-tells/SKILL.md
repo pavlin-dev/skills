@@ -33,34 +33,45 @@ Where no such reason exists yet, the honest move is to go and find the material,
 
 ## The tells
 
-A list of common signs at the time of writing, not laws and not complete. One alone means little. Several together are unmistakable. What they share is the reason they are tells: each is the first thing that arrives, and each would fit any product.
+Common signs at the time of writing, collected from what designers and developers report when they explain how they spot a generated interface. Not laws and not complete. One alone means little. Several together are unmistakable. What they share is the reason they are tells: each is the first thing that arrives, and each would fit any product.
 
 **The structure (the strongest tells, and the ones a restyle does not touch)**
-- The standard landing page order: hero, three feature cards, social proof, pricing, final call to action, whatever the product is.
-- Rows of identical cards: an icon in a tinted rounded square, a bold title, two lines of grey text. The icons decorate and carry no meaning.
-- Everything centred and equally weighted, so nothing is clearly the most important thing on the screen.
-- A dashboard as a wall of equal number tiles, each with a green arrow and a small sparkline.
+- The standard landing page skeleton: centred hero with a headline, a subtitle and two buttons, then three or six identical feature cards, numbered "how it works" steps, social proof, pricing, a final call to action, whatever the product is.
+- Identical cards everywhere: an icon on top (often in a tinted rounded square), a bold title, two lines of grey text. Cards inside cards, and cards around content that needed no box.
+- Everything centred and equally weighted. Every button styled as the main one. Nothing is clearly the most important thing on the screen.
+- A row of big numbers with small labels ("10,000+ users · 99.9% uptime"), and dashboards as a wall of equal tiles with an arrow and a sparkline that shows nothing.
+- A small pill badge above the headline.
 
 **Colour and surface**
-- Purple to blue or pink to orange gradients on backgrounds, buttons or headline text.
-- Glows, blurred colour blobs behind content, coloured shadows.
-- Translucent "glass" cards with a hairline border on a dark gradient.
-- Dark with neon accents, chosen because it feels technical.
-- The same large radius on everything, a card and the button inside it alike.
+- Purple, indigo or violet as the main colour, and gradients (purple to blue most of all) on backgrounds, buttons, headline text or big numbers.
+- Always dark, with a glow or "aurora" behind the hero, neon accents, coloured or very blurred shadows.
+- Translucent "glass" panels with a hairline border.
+- A thick coloured stripe on one side of each card, often a different colour per card. Coloured status dots on things that have no status.
+- The same radius and the same soft shadow on everything, a card and the button inside it alike.
+
+**Type**
+- The default typeface nobody picked: Inter, Roboto, Geist or the system font for everything. Or the handful of "characterful" faces every generator reaches for when asked to be less generic (Space Grotesk, Instrument Serif, Fraunces and similar).
+- Small uppercase spaced-out grey labels over every section. Monospace on text that is not code, to feel technical.
 
 **Words**
-- Headlines that hype or greet: "Supercharge your workflow", "Unleash", "Seamless", "Elevate", "Welcome back!".
-- Emoji as labels or bullets, exclamation marks, one headline word in italic or gradient.
-- Small uppercase spaced-out labels over every section, and "New" or "AI-powered" pills on things that are neither.
-- The same rhythm everywhere: three short parallel phrases, a headline with a colon.
+- Headlines that could sit on any product: "Supercharge your workflow", "Transform your X", "Build the future of work". Filler verbs and adjectives: unleash, empower, unlock, elevate, seamless, robust, cutting-edge.
+- A subtitle that repeats the headline in other words. Stock openers ("In today's fast-paced world").
+- Emoji as icons, bullets or section headers. Exclamation marks. One headline word in italic or gradient.
+- Sentences full of long dashes, groups of three parallel phrases, a headline with a colon.
+- Generic button labels repeated down the page ("Get started", "Learn more").
+- "New" or "AI-powered" pills on things that are neither.
 
 **Motion and decoration**
-- Things that pulse, float, shimmer or bounce when nothing happened. Everything fading up on scroll.
-- Filler pictures: abstract shapes, mesh gradients, stock-like people, anything that would decorate any product equally well.
+- Every section fading up on scroll. Every card growing slightly on hover, by the same amount. Things that pulse, float, shimmer or bounce when nothing happened.
+- Filler pictures: abstract 3D shapes, blobs, mesh gradients, stock-like or generated people (look for garbled text and wrong hands), anything that would decorate any product equally well.
+- A component library left exactly as it ships: its default cards, toasts, spinners, charts and initials avatars, untouched.
 
-**Carelessness (signs that nobody looked)**
-- Gaps that differ by a few pixels without a reason, elements that almost line up.
-- Placeholder content left in: "John Doe", "Acme", lorem ipsum, a chart with a smooth invented curve.
+**How it behaves (signs that nobody used it)**
+- Controls that look clickable and do nothing. Missing hover, focus, pressed and disabled states.
+- No loading, empty or error state: a blank area while data loads, "an error occurred" with nothing to do next, a form that greys out its button without saying why.
+- A layout that works at the sizes the framework names and breaks between them, or needs hover on a touch screen. Things overlapping that should not (a menu under the hero, text running out of its box).
+- Gaps and colours that almost match but not quite, elements that almost line up.
+- Leftovers: "John Doe", "Acme", lorem ipsum, "Coming soon", a chart with a smooth invented curve, the framework's default favicon, page title and share image.
 
 A new tell that is not on this list has the same two marks: you have seen it on many unrelated products lately, and it arrived without you thinking about it.
 
@@ -71,13 +82,17 @@ A new tell that is not on this list has the same two marks: you have seen it on 
 ## The mistakes on either side
 
 - **Leaving the default.** The most common one. Assume you drifted onto the tells until you have looked.
-- **Swapping to the next template.** Removing the gradient and reaching for whatever style is replacing it (grain, brutalism, a bento grid) is the same mistake one fashion later.
+- **Swapping to the next template.** This has already happened once in public. When the purple gradient on a dark hero became the known sign, advice against it spread, and generators moved together to a new default: a cream background, a serif headline and a muted green. People now name that combination as the tell. Whatever style you reach for because it is "what the non-generic sites do" is the same mistake one fashion later.
 - **Stripping until nothing is left.** Grey boxes and thin type are also a recognisable look, and a lifeless one. "Does not look AI-made" is not the goal. "Could only be this product" is.
 - **Fighting convention.** Navigation where people expect it, a form that looks like a form, a pricing table for prices: these are familiar because people rely on them to find their way. Being predictable in how a thing works is a kindness. The tells are about expression and content, not about conventions people navigate by.
 - **Redesigning what nobody asked you to.** In an existing product, the design system and the brand are decisions already made, and they win over this list. If you are asked for a small change and you see tells around it, name them and offer, do not restyle the page uninvited.
 
 ## How solid this is
 
-The test (would it fit another product?) and the rule about invented claims are firm. The list is an observation of what generated interfaces looked like when this was written, not research, and it will age: update it when the signs change. That people trust generic-looking products less is common experience, not a measured result.
+The test (would it fit another product?) and the rule about invented claims are firm.
+
+The list is other people's observations gathered from design articles, tool authors and forum threads, plus two rough counts: one person's survey of about 500 newly launched sites, reported as finding five or more of these signs on roughly a fifth of them, and a tally of what people complain about in threads asking why AI-built sites look alike. None of it is controlled research, the sources disagree in places (some call glass panels a tell, one count found people rarely mention them), and it will age: update it when the signs change. Sameness is also older than AI. Before this, every site looked like the default of the popular framework of its day. The cause is the same: an unexamined default.
+
+That people trust generic-looking products less is common experience and a claim these sources repeat, not something measured here.
 
 If this repository's `app-building` skill is in use, it covers what a screen shows and how much. This skill covers only whether the way it looks and speaks was decided.
