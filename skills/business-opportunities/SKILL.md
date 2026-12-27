@@ -94,6 +94,16 @@ The logic is the same, the methods differ.
 
 One-person businesses and freelancers sit between: fast decisions, real problems with a countable value, interviews that work.
 
+## A channel before more features
+
+A channel is the route by which customers reach a product: search, one platform, a marketplace, referrals, ads. Most projects an agent looks after do not lack features; they lack a channel that reliably brings in the right people. More building also feels like progress, so it wins by default.
+
+- **Ask "where do the next customers come from?" before "what do we build next?"** If the answer is vague, the next piece of work is reach or a test of reach, not a feature.
+- **One channel per project until it brings customers.** Pick the one where the segment already pays attention, put the effort there, and add a second only when the first works or has clearly failed. Five channels with a little effort each tell you nothing.
+- **Judge a channel by what it brings in a set time**, with the number written down before you start (visitors, sign-ups, enquiries, payments), as with any other test here. Steady daily visitors with no one returning or paying is traffic, not yet a channel.
+- **A channel that needs a person** (calls, outreach, relationships) still belongs to the user, see below. Say so early instead of building around the gap.
+- **Do not trade a working channel for a new one** because the new one is more interesting. Moving from an audience that already trusts you to a cold one can cost most of the results.
+
 ## What stays with the user
 
 Automate the search, the research, the drafts, the building and the measurement. Keep these with the user:
@@ -115,6 +125,7 @@ Keep one file per search area where the user keeps project notes (ask; a natural
 - **Asking "would you pay?"** instead of asking for a payment.
 - **Validating with friends**, or with whoever is easy to reach instead of the segment.
 - **Reading small numbers.** Three sign-ups from forty visits is not thirty times anything.
+- **Adding features to a product with no channel**, because building is pleasant and reach is hard.
 - **Testing the build** because building is pleasant, while reach and payment stay untested.
 - **Never killing anything.** If no idea has ever been stopped, the criteria are not real.
 - **Endless searching.** A fourth and fifth search while the first candidates were never tested.
